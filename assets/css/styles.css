@@ -4020,3 +4020,38 @@ html.cursor-pressed .cursor-ring {
 .transition-select { width: 100%; max-width: 100%; padding: 12px; border: 1px solid var(--border-strong); border-radius: 10px; background: var(--surface-solid); color: var(--text); font: inherit; }
 .transition-select:focus-visible, .settings-tabs button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 #transition-preview:disabled { opacity: .5; cursor: not-allowed; }
+
+/* SUPERNOVA Custom Theme */
+
+:root {
+  --violet: #a855f7;
+  --indigo: #7c3aed;
+  --cyan: #c084fc;
+  --pink: #d946ef;
+
+  --accent: #a855f7;
+  --accent-rgb: 168, 85, 247;
+  --accent-soft: #7c3aed;
+  --accent-soft-rgb: 124, 58, 237;
+  --accent-alt: #c084fc;
+  --accent-alt-rgb: 192, 132, 252;
+  --accent-pop: #d946ef;
+  --accent-pop-rgb: 217, 70, 239;
+  --accent-strong: #e9d5ff;
+}
+
+html[data-theme="dark"] {
+  --bg: #0b0616;
+  --bg-soft: #10091e;
+  --surface: #190d2b;
+  --surface-strong: #241238;
+  --surface-solid: #190d2b;
+  --border: #392052;
+  --border-strong: #633399;
+  --text: #ffffff;
+  --text-soft: #ddd0ed;
+  --muted: #a99abb;
+  --accent-contrast: #ffffff;
+  --glow: rgba(168, 85, 247, .15);
+  --grid-line: rgba(168, 85, 247, .04);
+}
